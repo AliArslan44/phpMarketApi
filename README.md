@@ -1,5 +1,12 @@
-database 
-market
+database:market
+<ul>
+  <li> 
+    musteri_id,
+    user_id
+  </li>
+  
+</ul>
+
   sepet
     musteri_id,
     user_id
